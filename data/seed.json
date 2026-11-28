@@ -4480,19 +4480,19 @@
    "image_query": "Elegoo PLA RFID 10 kg filament",
    "name": "Elegoo PLA (RFID) 10 kg",
    "store": "Elegoo EU (tienda oficial)",
-   "price": 94.99,
+   "price": 99.99,
    "reference_price": 129.9,
    "reference_label": "PVP tachado de la tienda",
    "annual_low": null,
    "annual_low_note": "sin histórico fiable",
    "verdict": "pasa",
-   "rank": 2,
+   "rank": 4,
    "tags": [
     "PLA",
     "10 kg",
     "RFID"
    ],
-   "note": "Salen unos 9,50 €/kg, razonable para un pack de 10 kg, pero no he podido contrastarlo con otra tienda ni con un precio previo. Algunas variantes de color aparecen a 99,99 €. Para gastar mucho filamento, el de Bambu por volumen sigue por delante.",
+   "note": "Hoy está a 99,99 € (unos 10 €/kg), 5 € más que cuando se publicó. El PVP tachado de 129,90 € no es referencia real y no hay histórico fiable. El PLA Basic de 10 kg en recarga sale a 96,99 € y el de Bambu por volumen sigue por delante.",
    "info": "Pack de 10 kg de PLA con chip RFID, pensado para impresoras Elegoo como la Centauri Carbon.",
    "link": "https://eu.elegoo.com/es-es/products/pla-rfid-filament-10-kg",
    "sources": [
@@ -4501,7 +4501,7 @@
      "url": "https://eu.elegoo.com/es-es/products/pla-rfid-filament-10-kg"
     }
    ],
-   "checked_on": "2026-11-15",
+   "checked_on": "2026-11-28",
    "facets": {
     "material": "PLA",
     "marca": "Elegoo",
@@ -11148,6 +11148,194 @@
     "marca": "Roborock",
     "tipo": "Aspira y friega",
     "autonomia": "45-70 min"
+   }
+  },
+  {
+   "price_text": null,
+   "currency": "€",
+   "annual_low": null,
+   "annual_low_note": "sin histórico fiable",
+   "discount_override": null,
+   "ends_on": null,
+   "highlights": [],
+   "options": [],
+   "checked_on": "2026-11-28",
+   "id": "shark-detect-empty-iw3612eu",
+   "section": "aspiradoras",
+   "illustration": "robot",
+   "image_query": "Shark Detect & Empty IW3612EU aspiradora sin cable",
+   "name": "Shark Detect & Empty IW3612EU",
+   "store": "SharkNinja España (tienda oficial)",
+   "price": 279.99,
+   "reference_price": 399.99,
+   "reference_label": "precio habitual de la tienda",
+   "verdict": "ok",
+   "rank": 3,
+   "tags": [
+    "60 min",
+    "autovaciado",
+    "detecta suciedad"
+   ],
+   "note": "279,99 € hoy en la tienda oficial, con envío gratis. En idealo es el precio más bajo: las demás tiendas piden desde 330 €. Sin histórico fiable no se puede hablar de mínimo. La base de autovaciado ahorra vaciar el depósito a menudo.",
+   "info": "Aspiradora escoba sin cable con base de autovaciado, detección de suciedad que adapta la succión y hasta 60 minutos de autonomía con batería extraíble.",
+   "link": "https://www.sharkninja.es/aspiradora-sin-cable-shark-detect-empty-con-base-de-autovaciado/IW3612EU.html",
+   "sources": [
+    {
+     "title": "SharkNinja España · IW3612EU",
+     "url": "https://www.sharkninja.es/aspiradora-sin-cable-shark-detect-empty-con-base-de-autovaciado/IW3612EU.html"
+    },
+    {
+     "title": "idealo · Shark IW3612EU",
+     "url": "https://www.idealo.es/precios/204990936/shark-iw3612eu-detect-clean-empty.html"
+    }
+   ],
+   "tracking": {
+    "source": "idealo",
+    "product_id": "204990936",
+    "url": "https://www.idealo.es/precios/204990936/shark-iw3612eu-detect-clean-empty.html",
+    "include_regex": "iw3612",
+    "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|filtro|cepillo|bater[ií]a|repuesto|bolsa"
+   },
+   "image_url": "https://cdn.idealo.com/folder/Product/204990/9/204990936/s11_produktbild_max/shark-iw3612eu-detect-clean-empty.jpg",
+   "facets": {
+    "marca": "Shark",
+    "tipo": "Escoba sin cable",
+    "autonomia": "45-70 min"
+   }
+  },
+  {
+   "price_text": null,
+   "currency": "€",
+   "annual_low": null,
+   "annual_low_note": "sin histórico fiable",
+   "discount_override": null,
+   "ends_on": null,
+   "highlights": [],
+   "options": [],
+   "checked_on": "2026-11-28",
+   "id": "shark-iy143heu",
+   "section": "aspiradoras",
+   "illustration": "robot",
+   "image_query": "Shark FloorDetect IY143HEU aspiradora sin cable",
+   "name": "Shark FloorDetect IY143HEU",
+   "store": "SharkNinja España (tienda oficial)",
+   "price": 149.99,
+   "reference_price": 199.99,
+   "reference_label": "precio habitual de la tienda",
+   "verdict": "ok",
+   "rank": 4,
+   "tags": [
+    "40 min",
+    "FloorDetect",
+    "HEPA"
+   ],
+   "note": "149,99 € hoy en la tienda oficial, con envío gratis; Fnac lo tiene al mismo precio según idealo y el resto, desde 218 €. Sin histórico fiable no es un mínimo demostrado. Autonomía justa (40 min), suficiente para un piso pequeño.",
+   "info": "Aspiradora escoba sin cable con detección de suciedad que adapta la succión, filtro HEPA, cabezal para pelo de mascotas y hasta 40 minutos de autonomía.",
+   "link": "https://www.sharkninja.es/aspiradora-sin-cable-shark/IY143HEU.html",
+   "sources": [
+    {
+     "title": "SharkNinja España · IY143HEU",
+     "url": "https://www.sharkninja.es/aspiradora-sin-cable-shark/IY143HEU.html"
+    },
+    {
+     "title": "idealo · Shark IY143HEU",
+     "url": "https://www.idealo.es/precios/214794976/shark-iy143heu.html"
+    }
+   ],
+   "tracking": {
+    "source": "idealo",
+    "product_id": "214794976",
+    "url": "https://www.idealo.es/precios/214794976/shark-iy143heu.html",
+    "include_regex": "iy143",
+    "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|filtro|cepillo|bater[ií]a|repuesto|bolsa"
+   },
+   "image_url": "https://cdn.idealo.com/folder/Product/214794/9/214794976/s11_produktbild_max/shark-iy143heu.jpg",
+   "facets": {
+    "marca": "Shark",
+    "tipo": "Escoba sin cable",
+    "autonomia": "Hasta 45 min"
+   }
+  },
+  {
+   "price_text": null,
+   "currency": "€",
+   "annual_low": null,
+   "annual_low_note": "sin histórico fiable",
+   "discount_override": null,
+   "ends_on": null,
+   "highlights": [],
+   "options": [],
+   "checked_on": "2026-11-28",
+   "id": "elegoo-pla-basic-10-kg-recarga",
+   "section": "filamento",
+   "illustration": "spool",
+   "image_query": "Elegoo PLA Basic 10 kg filamento",
+   "name": "Elegoo PLA Basic 10 kg (recarga sin bobina)",
+   "store": "Elegoo EU (tienda oficial)",
+   "price": 96.99,
+   "reference_price": 124.9,
+   "reference_label": "PVP tachado de la tienda",
+   "verdict": "ok",
+   "rank": 2,
+   "tags": [
+    "PLA",
+    "10 kg",
+    "9,70 €/kg"
+   ],
+   "note": "96,99 € por 10 kg en la variante «Refill» (sin bobina), unos 9,70 €/kg. El PVP tachado de 124,90 € no es referencia real y no hay histórico fiable. Buen precio por kilo si gastas mucho PLA; la versión con bobina sube a 109,99 €.",
+   "info": "Pack de 10 kg de PLA Basic de 1,75 mm en recarga, en varios colores. La variante con bobina reutilizable cuesta más.",
+   "link": "https://eu.elegoo.com/es-es/products/pla-basic-filament-1-75-mm-colored-10-kg",
+   "sources": [
+    {
+     "title": "Elegoo EU · PLA Basic 10 kg",
+     "url": "https://eu.elegoo.com/es-es/products/pla-basic-filament-1-75-mm-colored-10-kg"
+    }
+   ],
+   "facets": {
+    "material": "PLA",
+    "marca": "Elegoo",
+    "formato": "Pack"
+   }
+  },
+  {
+   "price_text": null,
+   "currency": "€",
+   "annual_low": null,
+   "annual_low_note": "sin histórico fiable",
+   "discount_override": null,
+   "ends_on": null,
+   "highlights": [],
+   "options": [],
+   "checked_on": "2026-11-28",
+   "id": "elegoo-petg-hf-10-kg",
+   "section": "filamento",
+   "illustration": "spool",
+   "image_query": "Elegoo PETG HF 10 kg filamento",
+   "name": "Elegoo PETG-HF 10 kg",
+   "store": "Elegoo EU (tienda oficial)",
+   "price": 99.99,
+   "reference_price": 129.9,
+   "reference_label": "PVP tachado de la tienda",
+   "verdict": "ok",
+   "rank": 3,
+   "tags": [
+    "PETG",
+    "10 kg",
+    "alto flujo"
+   ],
+   "note": "99,99 € por 10 kg, unos 10 €/kg, en 12 colores con stock hoy. El PVP tachado de 129,90 € no es referencia real y no hay histórico fiable. PETG de alto flujo, pensado para imprimir rápido.",
+   "info": "Pack de 10 kg de PETG de alto flujo (HF) de 1,75 mm, pensado para imprimir rápido.",
+   "link": "https://eu.elegoo.com/es-es/products/petg-hf-filament-10-kg",
+   "sources": [
+    {
+     "title": "Elegoo EU · PETG-HF 10 kg",
+     "url": "https://eu.elegoo.com/es-es/products/petg-hf-filament-10-kg"
+    }
+   ],
+   "facets": {
+    "material": "PETG",
+    "marca": "Elegoo",
+    "formato": "Pack"
    }
   }
  ],
