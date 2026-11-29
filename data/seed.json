@@ -9000,7 +9000,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "ok",
-   "rank": 1,
+   "rank": 2,
    "tags": [
     "60 g",
     "HERO 2 44K DPI",
@@ -9062,7 +9062,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "ok",
-   "rank": 2,
+   "rank": 3,
    "tags": [
     "8000 DPI",
     "clics silenciosos",
@@ -9115,7 +9115,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "ok",
-   "rank": 3,
+   "rank": 4,
    "tags": [
     "59 g",
     "sensor 30K",
@@ -9168,7 +9168,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "pasa",
-   "rank": 6,
+   "rank": 8,
    "tags": [
     "perfil bajo",
     "Bluetooth / Logi Bolt",
@@ -9221,7 +9221,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "pasa",
-   "rank": 7,
+   "rank": 9,
    "tags": [
     "switches amarillos",
     "6 teclas macro",
@@ -9436,7 +9436,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "pasa",
-   "rank": 6,
+   "rank": 8,
    "tags": [
     "850 W",
     "80+ Gold",
@@ -9553,7 +9553,7 @@
    "store": "MediaMarkt",
    "price": 449,
    "verdict": "pasa",
-   "rank": 4,
+   "rank": 5,
    "tags": [
     "Chip A16",
     "11\" Liquid Retina",
@@ -9607,7 +9607,7 @@
    "store": "MediaMarkt",
    "price": 569,
    "verdict": "no",
-   "rank": 6,
+   "rank": 7,
    "tags": [
     "10,9\"",
     "8 GB RAM",
@@ -9731,7 +9731,7 @@
    "store": "MediaMarkt",
    "price": 169,
    "verdict": "pasa",
-   "rank": 5,
+   "rank": 6,
    "tags": [
     "6\" 300 ppp",
     "16 GB",
@@ -10918,7 +10918,7 @@
    "store": "PcComponentes",
    "price": 34.99,
    "verdict": "ok",
-   "rank": 4,
+   "rank": 5,
    "tags": [
     "vertical",
     "4000 DPI",
@@ -10972,7 +10972,7 @@
    "store": "PcComponentes",
    "price": 104.99,
    "verdict": "ok",
-   "rank": 5,
+   "rank": 6,
    "tags": [
     "Hall effect",
     "75 %",
@@ -11342,6 +11342,326 @@
     "material": "PETG",
     "marca": "Elegoo",
     "formato": "Pack"
+   }
+  },
+  {
+   "id": "corsair-frame-4000d-rs-argb",
+   "section": "cajas",
+   "illustration": "pc",
+   "image_query": "Corsair Frame 4000D RS ARGB",
+   "name": "Corsair Frame 4000D RS ARGB",
+   "store": "PcComponentes",
+   "price": 89.9,
+   "price_text": null,
+   "currency": "€",
+   "reference_price": 114.9,
+   "reference_label": "PVPR de la tienda",
+   "annual_low": 89.9,
+   "annual_low_note": "mín. histórico en PcComponentes (ficha de la tienda)",
+   "discount_override": null,
+   "ends_on": null,
+   "verdict": "ok",
+   "rank": 6,
+   "tags": [
+    "ATX / E-ATX",
+    "Cristal templado",
+    "USB-C frontal"
+   ],
+   "highlights": [],
+   "note": "89,90 € en PcComponentes, su mínimo histórico en la tienda. Amazon.es lo pone al mismo precio según idealo; el resto, desde 95,49 €. Caja versátil de montaje modular, buena para refrigeración por aire o líquida.",
+   "info": "Semitorre modular con cristal templado, USB-C frontal y soporte para placas E-ATX.",
+   "link": "https://www.pccomponentes.com/torre-pc-corsair-frame-4000d-rs-argb-semi-torre-e-atx-cristal-templado-usb-c-negra",
+   "sources": [
+    {
+     "title": "PcComponentes · Corsair Frame 4000D RS ARGB",
+     "url": "https://www.pccomponentes.com/torre-pc-corsair-frame-4000d-rs-argb-semi-torre-e-atx-cristal-templado-usb-c-negra"
+    },
+    {
+     "title": "idealo · Corsair Frame 4000D RS ARGB",
+     "url": "https://www.idealo.es/precios/205564677/corsair-frame-4000d-rs-argb-black.html"
+    }
+   ],
+   "options": [],
+   "checked_on": "2026-11-29",
+   "tracking": {
+    "source": "idealo",
+    "product_id": "205564677",
+    "url": "https://www.idealo.es/precios/205564677/corsair-frame-4000d-rs-argb-black.html",
+    "include_regex": "frame\\s*4000d\\s*rs\\s*argb",
+    "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|lcd|ventilador|panel"
+   },
+   "image_url": "https://cdn.idealo.com/folder/Product/205564/6/205564677/s11_produktbild_max/corsair-frame-4000d-rs-argb-black.jpg",
+   "facets": {
+    "tipo": "Caja",
+    "formato": "ATX",
+    "marca": "Corsair"
+   }
+  },
+  {
+   "id": "corsair-3500x-lx-r-rgb-icue-link",
+   "section": "cajas",
+   "illustration": "pc",
+   "image_query": "Corsair 3500X LX-R RGB iCUE Link",
+   "name": "Corsair 3500X LX-R RGB iCUE Link",
+   "store": "PcComponentes",
+   "price": 89.95,
+   "price_text": null,
+   "currency": "€",
+   "reference_price": 194.9,
+   "reference_label": "PVPR de la tienda",
+   "annual_low": 89.95,
+   "annual_low_note": "mín. histórico en PcComponentes (ficha de la tienda)",
+   "discount_override": null,
+   "ends_on": null,
+   "verdict": "ok",
+   "rank": 7,
+   "tags": [
+    "ATX / E-ATX",
+    "3 ventiladores iCUE Link",
+    "Cristal templado"
+   ],
+   "highlights": [],
+   "note": "89,95 € en PcComponentes, mínimo histórico en la tienda. El PVPR de 194,90 € es inflado: las demás tiendas que aparecen en idealo piden de 94 a 121 €. Amazon.es lo iguala. Incluye 3 ventiladores con hub iCUE Link.",
+   "info": "Semitorre con cristal templado, 3 ventiladores RGB y hub iCUE Link para gestionar la iluminación con un solo cable.",
+   "link": "https://www.pccomponentes.com/torre-pc-corsair-3500x-lx-r-rgb-vidrio-templado-3x-ventiladores-soporte-e-atx-gestion-avanzada-de-cables-hub-icue-link-negro",
+   "sources": [
+    {
+     "title": "PcComponentes · Corsair 3500X LX-R RGB iCUE Link",
+     "url": "https://www.pccomponentes.com/torre-pc-corsair-3500x-lx-r-rgb-vidrio-templado-3x-ventiladores-soporte-e-atx-gestion-avanzada-de-cables-hub-icue-link-negro"
+    },
+    {
+     "title": "idealo · Corsair 3500X LX-R RGB iCUE Link",
+     "url": "https://www.idealo.es/precios/207940652/corsair-3500x-lx-r-rgb-icue-link.html"
+    }
+   ],
+   "options": [],
+   "checked_on": "2026-11-29",
+   "tracking": {
+    "source": "idealo",
+    "product_id": "207940652",
+    "url": "https://www.idealo.es/precios/207940652/corsair-3500x-lx-r-rgb-icue-link.html",
+    "include_regex": "3500x\\s*lx-?r",
+    "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|blanc[ao]|white|ventilador(es)?\\s+(de\\s+)?recambio"
+   },
+   "image_url": "https://cdn.idealo.com/folder/Product/207940/6/207940652/s11_produktbild_max/corsair-3500x-lx-r-rgb-icue-link.jpg",
+   "facets": {
+    "tipo": "Caja",
+    "formato": "ATX",
+    "marca": "Corsair"
+   }
+  },
+  {
+   "id": "corsair-air-5400-rs-r-argb",
+   "section": "cajas",
+   "illustration": "pc",
+   "image_query": "Corsair AIR 5400 RS-R ARGB",
+   "name": "Corsair AIR 5400 RS-R ARGB",
+   "store": "PcComponentes",
+   "price": 159.95,
+   "price_text": null,
+   "currency": "€",
+   "reference_price": 274.9,
+   "reference_label": "PVPR de la tienda",
+   "annual_low": 159.95,
+   "annual_low_note": "mín. histórico en PcComponentes (ficha de la tienda)",
+   "discount_override": null,
+   "ends_on": null,
+   "verdict": "pasa",
+   "rank": 9,
+   "tags": [
+    "Cristal curvo",
+    "Triple cámara",
+    "ARGB"
+   ],
+   "highlights": [],
+   "note": "159,95 € en PcComponentes, su mínimo en la tienda, y Amazon.es lo iguala. El PVPR de 274,90 € no sirve de referencia. Es una caja vistosa pero cara: por la mitad hay opciones con mejor flujo de aire.",
+   "info": "Semitorre panorámica de triple cámara con cristal curvo y ventiladores ARGB.",
+   "link": "https://www.pccomponentes.com/torre-pc-torre-corsair-air-5400-rs-r-argb-cristal-curvo-triple-camara-negro",
+   "sources": [
+    {
+     "title": "PcComponentes · Corsair AIR 5400 RS-R ARGB",
+     "url": "https://www.pccomponentes.com/torre-pc-torre-corsair-air-5400-rs-r-argb-cristal-curvo-triple-camara-negro"
+    },
+    {
+     "title": "idealo · Corsair AIR 5400 RS-R ARGB",
+     "url": "https://www.idealo.es/precios/208148697/corsair-air-5400-rs-r-argb-black.html"
+    }
+   ],
+   "options": [],
+   "checked_on": "2026-11-29",
+   "tracking": {
+    "source": "idealo",
+    "product_id": "208148697",
+    "url": "https://www.idealo.es/precios/208148697/corsair-air-5400-rs-r-argb-black.html",
+    "include_regex": "air\\s*5400\\s*rs-?r",
+    "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|blanc[ao]|white|lx-?r"
+   },
+   "image_url": "https://cdn.idealo.com/folder/Product/208148/6/208148697/s11_produktbild_max/corsair-air-5400-rs-r-argb-black.jpg",
+   "facets": {
+    "tipo": "Caja",
+    "formato": "ATX",
+    "marca": "Corsair"
+   }
+  },
+  {
+   "id": "logitech-mx-master-4",
+   "section": "perifericos",
+   "illustration": "pc",
+   "image_query": "Logitech MX Master 4 (grafito)",
+   "name": "Logitech MX Master 4 (grafito)",
+   "store": "PcComponentes",
+   "price": 99.0,
+   "price_text": null,
+   "currency": "€",
+   "reference_price": 129.99,
+   "reference_label": "PVPR de la tienda",
+   "annual_low": 109.99,
+   "annual_low_note": "mín. histórico en PcComponentes (ficha de la tienda)",
+   "discount_override": null,
+   "ends_on": null,
+   "verdict": "top",
+   "rank": 1,
+   "tags": [
+    "Inalámbrico",
+    "Respuesta háptica",
+    "8 botones"
+   ],
+   "highlights": [
+    "mín. histórico"
+   ],
+   "note": "99 € en PcComponentes, por debajo de su mínimo anterior en la tienda (109,99 €). Amazon.es y Fnac, a 99,99 € según idealo. Ratón ergonómico de oficina de referencia, para uso diario.",
+   "info": "Ratón ergonómico inalámbrico (RF y Bluetooth) con 8000 DPI, 8 botones y respuesta háptica.",
+   "link": "https://www.pccomponentes.com/raton-logitech-mx-master-4-inalambrico-rf-bluetooth-8000-dpi-grafito-8-botones-ergonomia",
+   "sources": [
+    {
+     "title": "PcComponentes · Logitech MX Master 4 (grafito)",
+     "url": "https://www.pccomponentes.com/raton-logitech-mx-master-4-inalambrico-rf-bluetooth-8000-dpi-grafito-8-botones-ergonomia"
+    },
+    {
+     "title": "idealo · Logitech MX Master 4 (grafito)",
+     "url": "https://www.idealo.es/precios/207889212/logitech-mx-master-4-graphite.html"
+    }
+   ],
+   "options": [],
+   "checked_on": "2026-11-29",
+   "tracking": {
+    "source": "idealo",
+    "product_id": "207889212",
+    "url": "https://www.idealo.es/precios/207889212/logitech-mx-master-4-graphite.html",
+    "include_regex": "mx\\s*master\\s*4",
+    "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|pale|gris claro|funda|combo"
+   },
+   "image_url": "https://cdn.idealo.com/folder/Product/207889/2/207889212/s11_produktbild_max/logitech-mx-master-4-graphite.jpg",
+   "facets": {
+    "tipo": "Ratón",
+    "conexion": "Inalámbrico",
+    "marca": "Logitech"
+   }
+  },
+  {
+   "id": "logitech-g413-tkl-se",
+   "section": "perifericos",
+   "illustration": "pc",
+   "image_query": "Logitech G413 TKL SE",
+   "name": "Logitech G413 TKL SE",
+   "store": "PcComponentes",
+   "price": 42.99,
+   "price_text": null,
+   "currency": "€",
+   "reference_price": 69.99,
+   "reference_label": "PVPR de la tienda",
+   "annual_low": 39.99,
+   "annual_low_note": "mín. histórico en PcComponentes (ficha de la tienda)",
+   "discount_override": null,
+   "ends_on": null,
+   "verdict": "ok",
+   "rank": 7,
+   "tags": [
+    "Teclado mecánico",
+    "TKL",
+    "Con cable"
+   ],
+   "highlights": [],
+   "note": "42,99 € en PcComponentes. Su mínimo en la tienda fue 39,99 € y idealo da Amazon.es a 39,99 € hoy, sin que yo lo haya podido comprobar. Teclado mecánico TKL básico y sólido para empezar.",
+   "info": "Teclado mecánico compacto sin teclado numérico, retroiluminado, con cable USB.",
+   "link": "https://www.pccomponentes.com/logitech-g413-tkl-se-teclado-gaming-mecanico-retroiluminado",
+   "sources": [
+    {
+     "title": "PcComponentes · Logitech G413 TKL SE",
+     "url": "https://www.pccomponentes.com/logitech-g413-tkl-se-teclado-gaming-mecanico-retroiluminado"
+    },
+    {
+     "title": "idealo · Logitech G413 TKL SE",
+     "url": "https://www.idealo.es/precios/202118053/logitech-g413-tkl-se-es.html"
+    }
+   ],
+   "options": [],
+   "checked_on": "2026-11-29",
+   "tracking": {
+    "source": "idealo",
+    "product_id": "202118053",
+    "url": "https://www.idealo.es/precios/202118053/logitech-g413-tkl-se-es.html",
+    "include_regex": "g413\\s*tkl\\s*se",
+    "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|\\bus\\b|combo|keycap"
+   },
+   "image_url": "https://cdn.idealo.com/folder/Product/202118/0/202118053/s11_produktbild_max/logitech-g413-tkl-se-es.jpg",
+   "facets": {
+    "tipo": "Teclado",
+    "conexion": "Con cable",
+    "marca": "Logitech"
+   }
+  },
+  {
+   "id": "lenovo-idea-tab-11-4gb-128gb",
+   "section": "tablets",
+   "illustration": "phone",
+   "image_query": "Lenovo Idea Tab 11\" 4 GB / 128 GB",
+   "name": "Lenovo Idea Tab 11\" 4 GB / 128 GB",
+   "store": "PcComponentes",
+   "price": 178.99,
+   "price_text": null,
+   "currency": "€",
+   "reference_price": 269.0,
+   "reference_label": "PVPR de la tienda",
+   "annual_low": 178.99,
+   "annual_low_note": "mín. histórico en PcComponentes (ficha de la tienda)",
+   "discount_override": null,
+   "ends_on": null,
+   "verdict": "ok",
+   "rank": 4,
+   "tags": [
+    "11\" 2,5K",
+    "4 GB / 128 GB",
+    "Wi-Fi"
+   ],
+   "highlights": [],
+   "note": "178,99 € en PcComponentes, su mínimo en la tienda; MediaMarkt y Fnac, a 179 € según idealo. Tablet de uso familiar con buena pantalla; 4 GB de RAM justos para multitarea.",
+   "info": "Tablet Android de 11 pulgadas con pantalla 2,5K, 128 GB de almacenamiento y batería de larga duración.",
+   "link": "https://www.pccomponentes.com/tablet-lenovo-idea-tab-11-wifi-4gb-128gb-gris-bateria-duradera",
+   "sources": [
+    {
+     "title": "PcComponentes · Lenovo Idea Tab 11\" 4 GB / 128 GB",
+     "url": "https://www.pccomponentes.com/tablet-lenovo-idea-tab-11-wifi-4gb-128gb-gris-bateria-duradera"
+    },
+    {
+     "title": "idealo · Lenovo Idea Tab 11\" 4 GB / 128 GB",
+     "url": "https://www.idealo.es/precios/213396769/lenovo-ideatab-zafr0468es.html"
+    }
+   ],
+   "options": [],
+   "checked_on": "2026-11-29",
+   "tracking": {
+    "source": "idealo",
+    "product_id": "213396769",
+    "url": "https://www.idealo.es/precios/213396769/lenovo-ideatab-zafr0468es.html",
+    "include_regex": "idea\\s*tab",
+    "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|plus|pro\\b|azul|blue|5g|4g|funda"
+   },
+   "image_url": "https://cdn.idealo.com/folder/Product/213396/7/213396769/s11_produktbild_max/lenovo-ideatab-zafr0468es.jpg",
+   "facets": {
+    "tipo": "Tablet",
+    "sistema": "Android",
+    "marca": "Lenovo"
    }
   }
  ],
