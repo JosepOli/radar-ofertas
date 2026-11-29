@@ -1,5 +1,5 @@
 {
- "checked_on": "2026-11-28",
+ "checked_on": "2026-11-29",
  "sections": [
   {
    "id": "cpu",
@@ -824,7 +824,7 @@
      "note": "agotado hoy"
     }
    ],
-   "checked_on": "2026-11-16",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Dreame",
     "base": "Vacía y lava mopas",
@@ -935,7 +935,7 @@
    },
    "image_url": "https://cdn.idealo.com/images/product/207702195/es_ES/0/max.jpg",
    "options": [],
-   "checked_on": "2026-11-18",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Dreame",
     "base": "Vacía y lava mopas",
@@ -1416,7 +1416,7 @@
      "checked_on": "2026-11-16"
     }
    ],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Moza",
     "tipo": "Solo base",
@@ -1477,7 +1477,7 @@
      "checked_on": "2026-11-16"
     }
    ],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Moza",
     "tipo": "Kit completo",
@@ -1654,7 +1654,7 @@
    },
    "image_url": "https://cdn.idealo.com/folder/Product/206311/9/206311927/s11_produktbild_max/simagic-alpha-evo-sport.jpg",
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Simagic",
     "tipo": "Solo base",
@@ -1710,7 +1710,7 @@
    },
    "image_url": "https://cdn.idealo.com/folder/Product/206311/9/206311931/s11_produktbild_max/simagic-alpha-evo-direct-drive.jpg",
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Simagic",
     "tipo": "Solo base",
@@ -1762,7 +1762,7 @@
    },
    "image_url": "https://cdn.idealo.com/folder/Product/207967/9/207967958/s11_produktbild_max/logitech-g-rs50-system-xbox-pc.jpg",
    "options": [],
-   "checked_on": "2026-11-27",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Logitech",
     "tipo": "Base y volante",
@@ -2052,7 +2052,7 @@
    },
    "image_url": "https://cdn.idealo.com/folder/Product/208466/6/208466677/s11_produktbild_max/snapmaker-u1.jpg",
    "options": [],
-   "checked_on": "2026-11-18",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Snapmaker",
     "color": "Multicolor"
@@ -2304,7 +2304,7 @@
    },
    "image_url": "https://cdn.idealo.com/folder/Product/203284/3/203284363/s11_produktbild_max/meta-quest-3-512gb.jpg",
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Meta",
     "estado": "Nueva",
@@ -2355,7 +2355,7 @@
    },
    "image_url": "https://cdn.idealo.com/folder/Product/204861/0/204861013/s11_produktbild_max/meta-quest-3s-128gb.jpg",
    "options": [],
-   "checked_on": "2026-11-27",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Meta",
     "estado": "Nueva",
@@ -4330,7 +4330,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|rubber|grip|kit"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/200301/4/200301428/s11_produktbild_max/thrustmaster-t-lcm-pedals.jpg",
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Thrustmaster",
     "freno": "Celda de carga",
@@ -4734,7 +4734,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|tray|bandeja|\\(t\\)"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/204581/8/204581803/s11_produktbild_max/amd-ryzen-7-9700x.jpg",
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "AMD",
     "plataforma": "AMD AM5",
@@ -4796,7 +4796,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|9600x3d|tray|bandeja|\\(t\\)"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/204581/8/204581805/s11_produktbild_max/amd-ryzen-5-9600x.jpg",
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "AMD",
     "plataforma": "AMD AM5",
@@ -4963,7 +4963,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|x3d2|tray|bandeja|\\(t\\)"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/206095/2/206095266/s11_produktbild_max/amd-ryzen-9-9950x3d.jpg",
-   "checked_on": "2026-11-17",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "AMD",
     "plataforma": "AMD AM5",
@@ -5091,7 +5091,7 @@
    "image_query": "Kingston Fury Beast RGB DDR5 32GB 6000 CL30",
    "name": "Kingston Fury Beast RGB 32 GB (2×16) DDR5-6000 CL30",
    "store": "PcComponentes",
-   "price": 791.88,
+   "price": 669.0,
    "verdict": "no",
    "rank": 6,
    "tags": [
@@ -5100,7 +5100,7 @@
     "CL30",
     "RGB"
    ],
-   "note": "Precio de crisis de la DRAM: casi 800 € por 32 GB. La Lexar CL40 de la lista cuesta 495 €. Espera si puedes, o ahorra el sobrecoste del RGB.",
+   "note": "PcComponentes lo vende hoy a 669 € (antes 791,88 €). Sigue siendo carísimo para 32 GB de DDR5: la memoria está por las nubes y no es momento de comprar si puedes esperar.",
    "info": "Kit de 2×16 GB con perfil EXPO/XMP y latencia CL30. Hay kits Kingston sin RGB desde unos 720 € en otras tiendas.",
    "link": "https://www.pccomponentes.com/memoria-ram-memoria-kingston-fury-beast-ddr5-rgb-32gb-6000mt-s-cl30-kit-2x16gb-dimm-negro",
    "sources": [
@@ -5121,7 +5121,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|cl36|cl40|64\\s?gb|5200|5600"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/204101/9/204101930/s11_produktbild_max/kingston-fury-beast-rgb-32gb-kit-ddr5-6000-cl30.jpg",
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "tipo": "DDR5",
     "capacidad": "32 GB",
@@ -5289,7 +5289,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/208322/8/208322827/s11_produktbild_max/powercolor-radeon-ai-pro-r9700.jpg",
-   "checked_on": "2026-11-21",
+   "checked_on": "2026-11-29",
    "facets": {
     "tipo": "Tarjeta gráfica",
     "chip": "AMD Radeon",
@@ -5342,7 +5342,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|gg0026|gg0027"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/208466/3/208466308/s11_produktbild_max/asus-ascent-gx10-gg0003bn.jpg",
-   "checked_on": "2026-11-15",
+   "checked_on": "2026-11-29",
    "facets": {
     "tipo": "Mini PC",
     "chip": "NVIDIA GB10",
@@ -5571,7 +5571,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/209055/0/209055038/s11_produktbild_max/hp-victus-15-fa2001ns.jpg",
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "uso": "Gaming",
     "marca": "HP",
@@ -5624,7 +5624,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|8\\s?gb"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/210667/3/210667321/s11_produktbild_max/lenovo-ideapad-slim-3-15-2026.jpg",
-   "checked_on": "2026-11-25",
+   "checked_on": "2026-11-29",
    "facets": {
     "uso": "Diario",
     "marca": "Lenovo",
@@ -5678,7 +5678,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|soporte|brazo|oled"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/209442/2/209442252/s11_produktbild_max/samsung-odyssey-g5-g50f-ls27fg506euxen.jpg",
-   "checked_on": "2026-11-26",
+   "checked_on": "2026-11-29",
    "facets": {
     "panel": "IPS",
     "hz": "180 Hz",
@@ -5799,7 +5799,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|soporte|brazo"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/208391/5/208391544/s11_produktbild_max/dell-s2725dsm.jpg",
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "panel": "IPS",
     "hz": "144 Hz",
@@ -5853,7 +5853,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|xg27aqdmg[rz]|soporte|lightbar"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/204427/5/204427524/s11_produktbild_max/asus-rog-strix-oled-xg27aqdmg.jpg",
-   "checked_on": "2026-11-15",
+   "checked_on": "2026-11-29",
    "facets": {
     "panel": "OLED",
     "hz": "240 Hz",
@@ -5914,7 +5914,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|soporte"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/207270/5/207270530/s11_produktbild_max/samsung-odyssey-oled-g60sf-s27fg602su.jpg",
-   "checked_on": "2026-11-15",
+   "checked_on": "2026-11-29",
    "facets": {
     "panel": "OLED",
     "hz": "500 Hz",
@@ -6112,7 +6112,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "ok",
-   "rank": 5,
+   "rank": 4,
    "tags": [
     "6,3\" pOLED",
     "Tensor G4",
@@ -6168,7 +6168,7 @@
    "image_query": "Apple iPhone 17 256GB",
    "name": "Apple iPhone 17 256 GB",
    "store": "Carrefour",
-   "price": 929,
+   "price": 949.0,
    "price_text": null,
    "currency": "€",
    "reference_price": 1109,
@@ -6177,15 +6177,15 @@
    "annual_low_note": "sin histórico fiable",
    "discount_override": null,
    "ends_on": "2026-11-29",
-   "verdict": "ok",
-   "rank": 4,
+   "verdict": "pasa",
+   "rank": 5,
    "tags": [
     "6,3\" OLED",
     "chip A19",
     "256 GB"
    ],
    "highlights": [],
-   "note": "Carrefour lo vende él mismo a 929 € (antes 1.009 €) hasta el 29/11: 180 € menos que en Apple (1.109 €) y 100 € menos que en PcComponentes. Rebaja de tienda, no de Black Friday, pero es el mejor precio con venta directa.",
+   "note": "Carrefour lo tiene hoy a 949 € (ayer 929 €) y la oferta acaba hoy. Con ese precio ya no es una buena opción: Fnac y otras tiendas lo tienen igual o más barato.",
    "info": "iPhone con pantalla OLED de 6,3\" y chip A19.",
    "link": "https://www.carrefour.es/apple-iphone-17-256-gb-63-pantalla-super-retina-xdr-chip-a19-negro/VC4A-31500615/p",
    "sources": [
@@ -6235,7 +6235,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|pro|air|funda|protector|512"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/207673/4/207673491/s11_produktbild_max/apple-iphone-17-256gb-negro.jpg",
-   "checked_on": "2026-11-27",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Apple",
     "sistema": "iOS",
@@ -6436,7 +6436,7 @@
    "image_query": "Sony WH-1000XM6 auriculares",
    "name": "Sony WH-1000XM6",
    "store": "Amazon.es",
-   "price": 346.28,
+   "price": 324.0,
    "price_text": null,
    "currency": "€",
    "reference_price": null,
@@ -6453,7 +6453,7 @@
     "plegable"
    ],
    "highlights": [],
-   "note": "346,28 € en Amazon.es (vendido por Amazon), poco menos que ayer. Sin descuento que lo distinga. Si no necesitas lo último, el XM5 cuesta bastante menos.",
+   "note": "Amazon.es los tiene hoy a 324 € (antes 346,28 €). Rebaja pequeña frente a su precio habitual; sin mínimo documentado que lo respalde.",
    "info": "Sucesor del XM5 con cancelación de ruido mejorada y diseño plegable.",
    "link": "https://www.amazon.es/dp/B0F2TSFXL7",
    "sources": [
@@ -6487,7 +6487,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|almohadilla|funda"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/206509/4/206509477/s11_produktbild_max/sony-wh-1000xm6.jpg",
-   "checked_on": "2026-11-22",
+   "checked_on": "2026-11-29",
    "facets": {
     "uso": "Cancelación de ruido",
     "formato": "Diadema",
@@ -6780,7 +6780,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|almohadilla|funda|repuesto"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/200711/2/200711292/s11_produktbild_max/sennheiser-hd-560s.jpg",
-   "checked_on": "2026-11-16",
+   "checked_on": "2026-11-29",
    "facets": {
     "uso": "Hi-Fi en casa",
     "formato": "Diadema",
@@ -6837,7 +6837,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|almohadilla|funda|repuesto|xbox"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/207121/5/207121523/s11_produktbild_max/razer-blackshark-v3-x-hyperspeed.jpg",
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "uso": "Gaming",
     "formato": "Diadema",
@@ -6996,7 +6996,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio|autoempty|y454|repuesto"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/210209/4/210209427/s11_produktbild_max/irobot-y414240.jpg",
-   "checked_on": "2026-11-15",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "iRobot",
     "base": "Solo carga",
@@ -7431,7 +7431,7 @@
    "ends_on": null,
    "highlights": [],
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "id": "asus-prime-b860m-a-wifi",
    "section": "placas",
    "illustration": "motherboard",
@@ -7494,7 +7494,7 @@
      "note": "vendido por Amazon"
     }
    ],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "id": "asus-tuf-gaming-x870-plus-wifi",
    "section": "placas",
    "illustration": "motherboard",
@@ -7548,14 +7548,14 @@
    "ends_on": null,
    "highlights": [],
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "id": "asus-tuf-gaming-b550-plus-wifi-ii",
    "section": "placas",
    "illustration": "motherboard",
    "image_query": "ASUS TUF Gaming B550-Plus WiFi II placa base",
    "name": "ASUS TUF Gaming B550-Plus WiFi II",
    "store": "PcComponentes",
-   "price": 181.58,
+   "price": 153.2,
    "verdict": "pasa",
    "rank": 6,
    "tags": [
@@ -7564,7 +7564,7 @@
     "DDR4",
     "WiFi 6"
    ],
-   "note": "PcComponentes la vende hoy a 181,58 € (ayer 188,29 €). Sin rebaja real. Chipset de 2020: solo tiene sentido para actualizar un Ryzen 5000 con DDR4.",
+   "note": "PcComponentes la vende hoy a 153,20 € (antes 181,58 €). Sin rebaja real frente al año. Chipset de 2020: solo tiene sentido para actualizar un Ryzen 5000 con DDR4.",
    "info": "B550 ATX para AM4 con DDR4, PCIe 4.0, dos M.2, WiFi 6 y LAN 2,5 GbE.",
    "link": "https://www.pccomponentes.com/placa-base-asus-tuf-gaming-b550-plus-wifi-ii-b550-am4-ddr4-atx-wifi-6-dual-m-2-rgb",
    "sources": [
@@ -7602,7 +7602,7 @@
    "ends_on": null,
    "highlights": [],
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "id": "pccom-lite-ryzen-5-8400f-rtx-5060-v2",
    "illustration": "pc",
    "image_query": "PcCom Lite Ryzen 5 8400F RTX 5060",
@@ -7645,7 +7645,7 @@
    "ends_on": null,
    "highlights": [],
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "id": "pccom-imperial-5800x3d-rtx-5070",
    "illustration": "pc",
    "image_query": "PcCom Imperial Ryzen 7 5800X3D RTX 5070",
@@ -7699,7 +7699,7 @@
    "ends_on": null,
    "highlights": [],
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "id": "pccom-imperial-7800x3d-rtx-5070-v2",
    "illustration": "pc",
    "image_query": "PcCom Imperial Ryzen 7 7800X3D RTX 5070 V2",
@@ -7830,7 +7830,7 @@
     "bahias": "2 bahías",
     "marca": "UGREEN"
    },
-   "checked_on": "2026-11-25"
+   "checked_on": "2026-11-29"
   },
   {
    "price_text": null,
@@ -7897,7 +7897,7 @@
     "bahias": "2 bahías",
     "marca": "Synology"
    },
-   "checked_on": "2026-11-17"
+   "checked_on": "2026-11-29"
   },
   {
    "price_text": null,
@@ -8030,7 +8030,7 @@
    "image_query": "SONOFF ZBDongle-E Zigbee",
    "name": "SONOFF Zigbee USB Dongle Plus (ZBDongle-E)",
    "store": "Amazon.es (vendido por Amazon)",
-   "price": 21.99,
+   "price": 16.95,
    "verdict": "ok",
    "rank": 2,
    "tags": [
@@ -8038,7 +8038,7 @@
     "EFR32MG21",
     "USB"
    ],
-   "note": "Precio habitual de este adaptador, sin rebaja especial. Sirve de coordinador Zigbee local para Home Assistant (ZHA) o Zigbee2MQTT, sin nube. Necesita un equipo con puerto USB donde ejecutar Home Assistant.",
+   "note": "Amazon.es lo vende hoy a 16,95 € (antes 21,99 €). Adaptador Zigbee barato y muy usado con Home Assistant y Zigbee2MQTT.",
    "info": "Coordinador Zigbee 3.0 USB basado en Silicon Labs EFR32MG21. Se usa con Home Assistant o Zigbee2MQTT.",
    "link": "https://www.amazon.es/SONOFF-Dongle-USB-Zigbee-ZBDongle/dp/B0B6P22YJC",
    "sources": [
@@ -8064,7 +8064,7 @@
     "protocolo": "Zigbee",
     "marca": "SONOFF"
    },
-   "checked_on": "2026-11-16"
+   "checked_on": "2026-11-29"
   },
   {
    "price_text": null,
@@ -8312,7 +8312,7 @@
     "bahias": "2 bahías",
     "marca": "Synology"
    },
-   "checked_on": "2026-11-28"
+   "checked_on": "2026-11-29"
   },
   {
    "id": "simagic-p500-pedales",
@@ -8507,7 +8507,7 @@
     }
    ],
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Heusinkveld",
     "freno": "Celda de carga",
@@ -8635,7 +8635,7 @@
      "note": "vendido y enviado por PcComponentes"
     }
    ],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "material": "Tubo de acero",
     "marca": "Next Level Racing",
@@ -8688,7 +8688,7 @@
     }
    ],
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "material": "Tubo de acero",
     "marca": "Wheel Stand Pro",
@@ -8962,7 +8962,7 @@
     }
    ],
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Thrustmaster",
     "tipo": "Kit completo",
@@ -9312,7 +9312,7 @@
    "image_query": "Corsair RM850x fuente",
    "name": "Corsair RM850x (2024) 850 W",
    "store": "Amazon.es (vendido por Amazon)",
-   "price": 119.88,
+   "price": 89.9,
    "price_text": null,
    "currency": "€",
    "reference_price": null,
@@ -9330,7 +9330,7 @@
     "12V-2x6"
    ],
    "highlights": [],
-   "note": "Fuente de gama alta con buena garantía y silenciosa. 120 € es un precio ajustado, pero sin histórico no podemos decir que sea el mejor del año.",
+   "note": "Amazon.es la vende hoy a 89,90 € (antes 119,88 €). Buena fuente ATX 3.1 de 850 W y precio de marca a la altura de lo mejor del mercado.",
    "info": "Fuente totalmente modular de 850 W con certificación Cybenetics Gold, compatible ATX 3.1 y conector 12V-2x6 nativo.",
    "link": "https://www.amazon.es/dp/B0D9C1DT62",
    "sources": [
@@ -9352,7 +9352,7 @@
     "exclude_regex": "shift|reacondicionad|usad[oa]|b-stock|refurb|accesorio"
    },
    "image_url": "https://cdn.idealo.com/folder/Product/204812/6/204812654/s11_produktbild_max/corsair-rm850x-2024-850w.jpg",
-   "checked_on": "2026-11-16",
+   "checked_on": "2026-11-29",
    "facets": {
     "tipo": "Fuente",
     "formato": "ATX",
@@ -9811,7 +9811,7 @@
     "bahias": "2 bahías",
     "marca": "QNAP"
    },
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "image_url": "https://cdn.idealo.com/folder/Product/202235/6/202235667/s11_produktbild_max/qnap-ts-264-8g.jpg"
   },
   {
@@ -9927,7 +9927,7 @@
     "protocolo": "Matter",
     "marca": "tado°"
    },
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "image_url": "https://cdn.idealo.com/folder/Product/204318/1/204318198/s11_produktbild_max/tado-smart-thermostat-x-starter-kit-wired-thermostat-bridge-x.jpg"
   },
   {
@@ -10012,7 +10012,7 @@
     "protocolo": "Matter",
     "marca": "Nuki"
    },
-   "checked_on": "2026-11-28"
+   "checked_on": "2026-11-29"
   },
   {
    "price_text": null,
@@ -10065,7 +10065,7 @@
     "protocolo": "Thread",
     "marca": "Aqara"
    },
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "image_url": "https://cdn.idealo.com/folder/Product/203096/7/203096718/s11_produktbild_max/aqara-dw-s02d.jpg"
   },
   {
@@ -10281,7 +10281,7 @@
      "note": "negro mate o gris satinado"
     }
    ],
-   "checked_on": "2026-11-16",
+   "checked_on": "2026-11-29",
    "facets": {
     "material": "Tubo de acero",
     "color": "Negro",
@@ -10553,7 +10553,7 @@
     "color": "Otro",
     "marca": "SimXPro"
    },
-   "checked_on": "2026-11-28"
+   "checked_on": "2026-11-29"
   },
   {
    "id": "amazon-kindle-colorsoft-2024-16gb",
@@ -10729,7 +10729,7 @@
     "hz": "120 Hz",
     "marca": "Philips"
    },
-   "checked_on": "2026-11-23"
+   "checked_on": "2026-11-29"
   },
   {
    "id": "gigabyte-ud850gm-pg5-v2-850w",
@@ -10945,7 +10945,7 @@
     "conexion": "Inalámbrico",
     "marca": "Logitech"
    },
-   "checked_on": "2026-11-28"
+   "checked_on": "2026-11-29"
   },
   {
    "price_text": null,
@@ -10987,7 +10987,7 @@
     "conexion": "Inalámbrico",
     "marca": "Keychron"
    },
-   "checked_on": "2026-11-28"
+   "checked_on": "2026-11-29"
   },
   {
    "price_text": null,
@@ -11159,7 +11159,7 @@
    "ends_on": null,
    "highlights": [],
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "id": "shark-detect-empty-iw3612eu",
    "section": "aspiradoras",
    "illustration": "robot",
@@ -11212,7 +11212,7 @@
    "ends_on": null,
    "highlights": [],
    "options": [],
-   "checked_on": "2026-11-28",
+   "checked_on": "2026-11-29",
    "id": "shark-iy143heu",
    "section": "aspiradoras",
    "illustration": "robot",
