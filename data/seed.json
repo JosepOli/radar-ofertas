@@ -878,7 +878,7 @@
    },
    "image_url": "https://cdn.idealo.com/folder/Product/210683/9/210683941/s11_produktbild_max/roborock-saros-20.jpg",
    "options": [],
-   "checked_on": "2026-11-16",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Roborock",
     "base": "Vacía y lava mopas",
@@ -1081,14 +1081,20 @@
     "gama media",
     "HA oficial"
    ],
-   "highlights": [],
-   "note": "Correcto, pero el Qrevo 2 por 299 € es mejor compra.",
+   "highlights": [
+    "con código"
+   ],
+   "note": "Correcto, pero el Qrevo 2 por 299 € es mejor compra. Con el código INFBF2026 en caja: 332,49 € (hasta 30/11).",
    "info": "Cepillos antienredos y base de autovaciado.",
    "link": "https://www.infobae.com/america/agencias/2026/11/10/roborock-adelanta-sus-ofertas-de-black-friday-con-descuentos-de-hasta-el-57-en-robots-aspiradores/",
    "sources": [
     {
      "title": "Infobae · Black Friday Roborock",
      "url": "https://www.infobae.com/america/agencias/2026/11/10/roborock-adelanta-sus-ofertas-de-black-friday-con-descuentos-de-hasta-el-57-en-robots-aspiradores/"
+    },
+    {
+     "title": "El Grupo Informático · código INFBF2026",
+     "url": "https://www.elgrupoinformatico.com/n/black-friday-roborock-2026-ofertas/"
     }
    ],
    "tracking": {
@@ -1099,7 +1105,7 @@
     "exclude_regex": "reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|prox|white|blanco|accesorio|filtro|cepillo"
    },
    "options": [],
-   "checked_on": "2026-11-16",
+   "checked_on": "2026-11-29",
    "facets": {
     "marca": "Roborock",
     "base": "Vacía y lava mopas",
