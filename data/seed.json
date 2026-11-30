@@ -5708,7 +5708,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "pasa",
-   "rank": 5,
+   "rank": 6,
    "tags": [
     "27\" QHD",
     "180 Hz",
@@ -5775,7 +5775,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "pasa",
-   "rank": 6,
+   "rank": 7,
    "tags": [
     "27\" QHD",
     "144 Hz",
@@ -5883,7 +5883,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "no",
-   "rank": 7,
+   "rank": 8,
    "tags": [
     "QD-OLED 27\"",
     "QHD",
@@ -9436,7 +9436,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "pasa",
-   "rank": 8,
+   "rank": 9,
    "tags": [
     "850 W",
     "80+ Gold",
@@ -10808,7 +10808,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "pasa",
-   "rank": 4,
+   "rank": 5,
    "tags": [
     "27\" QHD",
     "IPS 144 Hz",
@@ -11467,7 +11467,7 @@
    "discount_override": null,
    "ends_on": null,
    "verdict": "pasa",
-   "rank": 9,
+   "rank": 10,
    "tags": [
     "Cristal curvo",
     "Triple cámara",
@@ -11661,6 +11661,112 @@
    "facets": {
     "tipo": "Tablet",
     "sistema": "Android",
+    "marca": "Lenovo"
+   }
+  },
+  {
+   "id": "msi-mag-a1250gl-pcie5",
+   "section": "cajas",
+   "illustration": "pc",
+   "image_query": "MSI MAG A1250GL PCIE5 fuente 1250W",
+   "name": "MSI MAG A1250GL PCIE5 1250 W",
+   "store": "PcComponentes",
+   "price": 82.99,
+   "price_text": null,
+   "currency": "€",
+   "reference_price": 163.99,
+   "reference_label": "PVPR de la tienda",
+   "annual_low": 60.95,
+   "annual_low_note": "60,95 € en Amazon.es (Chollometro, caducado esta semana)",
+   "discount_override": null,
+   "ends_on": null,
+   "verdict": "ok",
+   "rank": 8,
+   "tags": [
+    "1250 W",
+    "80+ Gold",
+    "ATX 3.1",
+    "12V-2x6"
+   ],
+   "highlights": [],
+   "note": "82,99 € en PcComponentes, con envío gratis y en stock. El resto de tiendas la pone entre 134 € y 155 €. Hace una semana estuvo a 60,95 € en Amazon.es, así que no es su mínimo. Ojo: el ventilador no se para nunca.",
+   "info": "Fuente ATX 3.1 de 1250 W, totalmente modular, con cable 12V-2x6 nativo de 600 W y 10 años de garantía.",
+   "link": "https://www.pccomponentes.com/fuente-alimentacion-msi-mag-a1250gl-atx-3-1-pcie-5-1-1250w-80-plus-gold-modular",
+   "sources": [
+    {
+     "title": "PcComponentes · MSI MAG A1250GL",
+     "url": "https://www.pccomponentes.com/fuente-alimentacion-msi-mag-a1250gl-atx-3-1-pcie-5-1-1250w-80-plus-gold-modular"
+    },
+    {
+     "title": "idealo · MSI MAG A1250GL 1250W",
+     "url": "https://www.idealo.es/precios/204790849/msi-mag-a1250gl-1250w.html"
+    },
+    {
+     "title": "Chollometro · A1250GL 60,95 € en Amazon (caducado)",
+     "url": "https://www.chollometro.com/ofertas/msi-mag-a1250gl-pcie5-fuente-de-alimentacion-2079726"
+    }
+   ],
+   "options": [],
+   "checked_on": "2026-11-30",
+   "tracking": {
+    "source": "idealo",
+    "product_id": "204790849",
+    "url": "https://www.idealo.es/precios/204790849/msi-mag-a1250gl-1250w.html",
+    "include_regex": "a1250gl",
+    "exclude_regex": "a1250p|reacondicionad|usad[oa]|segunda mano|b-stock|demo|refurb|accesorio"
+   },
+   "image_url": "https://cdn.idealo.com/folder/Product/204790/8/204790849/s11_produktbild_max/msi-mag-a1250gl-1250w.jpg",
+   "facets": {
+    "tipo": "Fuente",
+    "formato": "ATX",
+    "marca": "MSI"
+   }
+  },
+  {
+   "id": "lenovo-legion-27q-18-qhd-240",
+   "section": "monitores",
+   "illustration": "monitor",
+   "image_query": "Lenovo Legion 27Q-18 monitor QHD 240Hz",
+   "name": "Lenovo Legion 27Q-18 · 27\" QHD 240 Hz",
+   "store": "Lenovo (tienda oficial)",
+   "price": 149.01,
+   "price_text": null,
+   "currency": "€",
+   "reference_price": 269.01,
+   "reference_label": "precio habitual en Lenovo",
+   "annual_low": null,
+   "annual_low_note": "sin histórico fiable",
+   "discount_override": null,
+   "ends_on": null,
+   "verdict": "ok",
+   "rank": 4,
+   "tags": [
+    "27\" QHD",
+    "IPS 240 Hz",
+    "0,5 ms MPRT",
+    "FreeSync Premium"
+   ],
+   "highlights": [
+    "con código"
+   ],
+   "note": "149,01 € en la ficha de Lenovo (habitual 269,01 €). Chollometro dice que hay que aplicar el cupón BLACKFRIDAY26 en la cesta; no he podido confirmar hasta cuándo vale. QHD a 240 Hz por este precio es poco habitual.",
+   "info": "Monitor IPS de 27\" a 2560×1440 y 240 Hz, compatible con FreeSync Premium y G-SYNC. Dos HDMI y un DisplayPort.",
+   "link": "https://www.lenovo.com/es/es/p/accessories-and-software/monitors/gaming/68abgac4eu",
+   "sources": [
+    {
+     "title": "Lenovo España · Legion 27Q-18",
+     "url": "https://www.lenovo.com/es/es/p/accessories-and-software/monitors/gaming/68abgac4eu"
+    },
+    {
+     "title": "Chollometro · Legion 27Q-18 a 149,01 €",
+     "url": "https://www.chollometro.com/ofertas/monitor-gaming-lenovo-legion-27q-18-de-27-qhd-ips-a-240-hz-05-ms-freesync-premium-y-compatible-con-g-sync-2092007"
+    }
+   ],
+   "options": [],
+   "checked_on": "2026-11-30",
+   "facets": {
+    "panel": "IPS",
+    "hz": "240 Hz",
     "marca": "Lenovo"
    }
   }
